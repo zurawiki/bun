@@ -369,7 +369,7 @@
         },
         {
           "name": "allow-unused-patches",
-          "description": "Warn instead of failing when a patchedDependencies entry matches no package",
+          "description": "With --frozen-lockfile, warn instead of failing when a patchedDependencies entry matches no package",
           "hasValue": false,
           "required": false,
           "multiple": false
@@ -750,7 +750,7 @@
         },
         {
           "name": "allow-unused-patches",
-          "description": "Warn instead of failing when a patchedDependencies entry matches no package",
+          "description": "With --frozen-lockfile, warn instead of failing when a patchedDependencies entry matches no package",
           "hasValue": false,
           "required": false,
           "multiple": false
@@ -1141,7 +1141,7 @@
         },
         {
           "name": "allow-unused-patches",
-          "description": "Warn instead of failing when a patchedDependencies entry matches no package",
+          "description": "With --frozen-lockfile, warn instead of failing when a patchedDependencies entry matches no package",
           "hasValue": false,
           "required": false,
           "multiple": false
@@ -1465,7 +1465,7 @@
         },
         {
           "name": "allow-unused-patches",
-          "description": "Warn instead of failing when a patchedDependencies entry matches no package",
+          "description": "With --frozen-lockfile, warn instead of failing when a patchedDependencies entry matches no package",
           "hasValue": false,
           "required": false,
           "multiple": false
@@ -1959,7 +1959,7 @@
         },
         {
           "name": "allow-unused-patches",
-          "description": "Warn instead of failing when a patchedDependencies entry matches no package",
+          "description": "With --frozen-lockfile, warn instead of failing when a patchedDependencies entry matches no package",
           "hasValue": false,
           "required": false,
           "multiple": false
@@ -2370,7 +2370,7 @@
         },
         {
           "name": "allow-unused-patches",
-          "description": "Warn instead of failing when a patchedDependencies entry matches no package",
+          "description": "With --frozen-lockfile, warn instead of failing when a patchedDependencies entry matches no package",
           "hasValue": false,
           "required": false,
           "multiple": false
@@ -2706,7 +2706,7 @@
         },
         {
           "name": "allow-unused-patches",
-          "description": "Warn instead of failing when a patchedDependencies entry matches no package",
+          "description": "With --frozen-lockfile, warn instead of failing when a patchedDependencies entry matches no package",
           "hasValue": false,
           "required": false,
           "multiple": false
@@ -3018,7 +3018,7 @@
         },
         {
           "name": "allow-unused-patches",
-          "description": "Warn instead of failing when a patchedDependencies entry matches no package",
+          "description": "With --frozen-lockfile, warn instead of failing when a patchedDependencies entry matches no package",
           "hasValue": false,
           "required": false,
           "multiple": false
@@ -3323,7 +3323,7 @@
         },
         {
           "name": "allow-unused-patches",
-          "description": "Warn instead of failing when a patchedDependencies entry matches no package",
+          "description": "With --frozen-lockfile, warn instead of failing when a patchedDependencies entry matches no package",
           "hasValue": false,
           "required": false,
           "multiple": false
@@ -3705,7 +3705,7 @@
         },
         {
           "name": "allow-unused-patches",
-          "description": "Warn instead of failing when a patchedDependencies entry matches no package",
+          "description": "With --frozen-lockfile, warn instead of failing when a patchedDependencies entry matches no package",
           "hasValue": false,
           "required": false,
           "multiple": false
@@ -4213,7 +4213,7 @@
         },
         {
           "name": "allow-unused-patches",
-          "description": "Warn instead of failing when a patchedDependencies entry matches no package",
+          "description": "With --frozen-lockfile, warn instead of failing when a patchedDependencies entry matches no package",
           "hasValue": false,
           "required": false,
           "multiple": false

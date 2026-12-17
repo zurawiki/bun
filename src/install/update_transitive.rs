@@ -800,9 +800,10 @@ fn report_patch_key_without_version(
     log.add_fmt_no_excerpt(kind, source, key_loc, message);
 }
 
-/// Reports each `patchedDependencies` key that matches no package in the cleaned lockfile; an error unless allowed.
+/// Reports each `patchedDependencies` key that matches no package in the cleaned lockfile; an error under `--frozen-lockfile` unless allowed.
 pub(crate) fn check_unused_patches(manager: &mut PackageManager) -> crate::Result<()> {
-    let allow_unused = manager.options.allow_unused_patches;
+    let allow_unused =
+        manager.options.allow_unused_patches || !manager.options.enable.frozen_lockfile();
     let silent = manager.options.log_level == LogLevel::Silent;
     let log = manager.log;
     let path = manager.root_package_json_path.as_bytes();
